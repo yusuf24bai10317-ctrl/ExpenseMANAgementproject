@@ -1,0 +1,2 @@
+Food,120.0,Lunch
+Transport,50.0,Auto
